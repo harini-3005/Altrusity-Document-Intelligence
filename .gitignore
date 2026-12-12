@@ -1,0 +1,46 @@
+# API keys and environment variables
+.env
+.env.*
+!.env.example
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded documents
+backend/uploads/
+
+# Vector storage
+backend/vector_store/
+chroma_db/
+chroma_data/
+
+# Local AI models
+backend/ai_models/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
